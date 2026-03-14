@@ -1,0 +1,27 @@
+github:
+  app_id: 12345
+  private_key_path: ~/.config/gh-auth-app/private-key.pem
+  installation_id: 67890
+
+  # Optional: scope installation token to specific repositories (max 500)
+  # If omitted, token can access all repos the app is installed on
+  repositories:
+    - my-repo
+    - another-repo
+
+  # Optional: scope installation token permissions
+  # If omitted, token gets all permissions the app was granted
+  # Values: read, write
+  permissions:
+    contents: write
+    pull_requests: write
+    issues: read
+    administration: write
+    members: write
+
+telegram:
+  bot_token: ${TELEGRAM_BOT_TOKEN}
+  chat_id: 150208596
+
+confirmation:
+  timeout_seconds: 60
